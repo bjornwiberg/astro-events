@@ -1004,9 +1004,9 @@ hoist-non-react-statics@^3.3.1:
     react-is "^16.7.0"
 
 ical-generator@^11.0.0:
-  version "11.1.4"
-  resolved "https://registry.yarnpkg.com/ical-generator/-/ical-generator-11.1.4.tgz#fa572f0fd3607cfa038c9464150512fb1736f803"
-  integrity sha512-mQRAdCWEroPJOG3j/xDom+AzG31bgplmGLIoGXG+mko26LB+80iexHsCnfoycvMldkaHMjW76E6aTFuGRG6JWQ==
+  version "11.1.5"
+  resolved "https://registry.yarnpkg.com/ical-generator/-/ical-generator-11.1.5.tgz#53b3037aa98790f7968286450bd96b1e70669199"
+  integrity sha512-CWwZwkHyPQsXUzQBG7u5969UQ6f/rtzneMY1zBTW8kfcYunTRMELlMij0dodjsv1S7KpJ+BBVq3YcmokJ/xEtA==
 
 import-fresh@^3.2.1:
   version "3.3.1"
